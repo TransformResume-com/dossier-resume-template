@@ -10,6 +10,14 @@
 
 A compact single-column A4 resume for MBA graduates and managers in finance, consulting and general management who need to fit a lot on one page. The name sits top left over a one-line contact strip. Section headings are thin light grey bars with bold capitals, the education grid is compact, and bullets are tight with bold key phrases. Charcoal and grey only, no photo and no logo, so it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A compact single-column A4 resume for MBA graduates and managers in finance, consulting and general management who need to fit a lot on one page.
+
+## Keywords
+
+Dossier resume template, Dossier resume, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
